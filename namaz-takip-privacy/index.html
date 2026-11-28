@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayer Tracker: Salah Times (Namaz Takip) — Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8faf9;
+      --surface: #ffffff;
+      --surface-muted: #f1f5f4;
+      --text: #18211f;
+      --text-muted: #52615d;
+      --border: #dce5e2;
+      --accent: #0f766e;
+      --accent-hover: #0d5f59;
+      --accent-soft: #e6f4f2;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1413;
+        --surface: #171e1c;
+        --surface-muted: #1f2926;
+        --text: #eaf0ee;
+        --text-muted: #a2b1ac;
+        --border: #2a3633;
+        --accent: #2dd4bf;
+        --accent-hover: #5eead4;
+        --accent-soft: #133531;
+        --shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3rem;
+    }
+
+    header {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+
+    .brand {
+      margin: 0 0 0.75rem;
+      font-size: 1.5rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .lang-nav a {
+      display: inline-block;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background-color: var(--surface-muted);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.925rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-nav a:hover,
+    .lang-nav a:focus-visible {
+      background-color: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      outline: none;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    section.policy {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem 1.25rem;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 1rem;
+    }
+
+    section.policy:target {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px var(--accent-soft), var(--shadow);
+    }
+
+    section.policy h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.35rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .meta {
+      margin: 0 0 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.25rem;
+    }
+
+    .intro {
+      margin: 0 0 1.25rem;
+    }
+
+    section.policy h3 {
+      margin: 1.25rem 0 0.4rem;
+      font-size: 1.05rem;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    section.policy p {
+      margin: 0 0 0.75rem;
+    }
+
+    section.policy ul {
+      margin: 0.25rem 0 0.75rem;
+      padding-inline-start: 1.35rem;
+    }
+
+    section.policy li {
+      margin-bottom: 0.4rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent-hover);
+    }
+
+    .back-top {
+      margin-top: 1.25rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+    }
+
+    .back-top a {
+      text-decoration: none;
+      color: var(--text-muted);
+    }
+
+    .back-top a:hover,
+    .back-top a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 2rem 1.5rem 4rem;
+      }
+
+      header {
+        padding: 1.5rem 1.75rem;
+      }
+
+      section.policy {
+        padding: 2rem 1.75rem;
+      }
+    }
+    .brand-sub { margin: 4px 0 0; opacity: .7; font-size: 15px; }
+  </style>
+</head>
+<body id="top">
+  <div class="container">
+    <header>
+      <h1 class="brand">Prayer Tracker: Salah Times</h1>
+      <p class="brand-sub">Namaz Takip</p>
+      <nav class="lang-nav" aria-label="Language">
+        <a href="#tr" lang="tr">Türkçe</a>
+        <a href="#en" lang="en">English</a>
+        <a href="#ar" lang="ar" dir="rtl">العربية</a>
+        <a href="#de" lang="de">Deutsch</a>
+        <a href="#ru" lang="ru">Русский</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tr" class="policy" lang="tr">
+        <h2>Gizlilik Politikası</h2>
+        <div class="meta">
+          <span><strong>Geliştirici:</strong> Namaz Takip</span>
+          <span><strong>Yürürlük Tarihi:</strong> 20 Kasım 2026</span>
+        </div>
+        <p class="intro">Bu gizlilik politikası, App Store'da "Prayer Tracker: Salah Times" adıyla yayınlanan Namaz Takip iOS uygulamasının verileri nasıl işlediğini açıklar.</p>
+
+        <h3>1. Hesap ve Analitik</h3>
+        <p>Namaz Takip herhangi bir hesap veya kayıt gerektirmez ve hiçbir analitik SDK'sı kullanmaz.</p>
+
+        <h3>2. Konum Verileri</h3>
+        <ul>
+          <li>Konum bilgisi ("Uygulamayı Kullanırken" izni ile) namaz vakitlerini ve kıble yönünü hesaplamak için kullanılır.</li>
+          <li>Namaz vakitlerini almak amacıyla koordinatlar (ondalık 4 basamağa yuvarlanarak) HTTPS üzerinden üçüncü taraf AlAdhan API'sine (api.aladhan.com) gönderilir.</li>
+          <li>Yer adı, Apple'ın coğrafi kodlama (geocoding) hizmeti aracılığıyla çözümlenir.</li>
+          <li>Konum izni vermek istemeyen kullanıcılar şehri elle seçebilir. Şehir araması Apple Haritalar (MapKit) hizmeti üzerinden yapılır; seçilen şehrin adı ve koordinatları yalnızca cihazda saklanır.</li>
+          <li>Bildirimleri arka planda yenilemek için bilinen son koordinatlar cihazda saklanır.</li>
+          <li>Uygulama, konum bilgisini reklamcılık için kullanmaz.</li>
+        </ul>
+
+        <h3>3. Cihaz İçi Veri Saklama</h3>
+        <p>Namaz geçmişi, kaza namazı kayıtları, kaza planı, seriler (streaks) ve ayarlar cihazda (ve kullanıcının kendi cihaz yedeklemelerinde) saklanır. Kullanıcının cihazında iCloud açıksa bu veriler ayrıca kullanıcının kendi iCloud hesabına (Apple iCloud anahtar-değer deposu) yedeklenir; yedek yalnızca kullanıcının Apple kimliğiyle erişilebilir ve geri yükleme yalnızca kullanıcının onayıyla yapılır. Ana ekran ve kilit ekranı widget'ları, bugünün namaz vakitleri ve durumlarından oluşan bir özeti cihaz içinde paylaşılan bir alandan okur. Geliştiricinin (Namaz Takip) bir sunucusu yoktur ve bu verilere erişemez. Uygulamanın silinmesi cihazdaki verileri siler; iCloud yedeği iOS Ayarlar &gt; Apple Kimliği &gt; iCloud bölümünden yönetilebilir.</p>
+
+        <h3>4. Yerel Bildirimler</h3>
+        <p>Yerel bildirimler, kullanıcıya namaz vakitlerinden 15 dakika önce hatırlatma yapar. Bildirimler cihaz üzerinde planlanır ve arka planda yenilenebilir.</p>
+
+        <h3>5. Reklamlar</h3>
+        <p>Uygulama, Google AdMob aracılığıyla banner reklamlar gösterir. Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre'de onay Google'ın User Messaging Platform (UMP) aracı ile toplanır; reklamlar yalnızca onay izin verdiğinde istenir (kişiselleştirilmemiş reklamlar yine de gösterilebilir). App Tracking Transparency istemi, reklam tanımlayıcısını (IDFA) kullanmak için izin ister; izni reddetmek uygulama özelliklerini etkilemez. Google, cihaz tanımlayıcılarını, IP adresini ve reklam etkileşim verilerini kendi politikaları kapsamında işleyebilir: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></p>
+
+        <h3>6. Çocukların Gizliliği</h3>
+        <p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bu çocukların verilerini bilerek toplamaz.</p>
+
+        <h3>7. İzinlerin Yönetilmesi</h3>
+        <p>Konum, bildirim ve takip izinleri iOS Ayarlar menüsünden değiştirilebilir.</p>
+
+        <h3>8. Politika Değişiklikleri</h3>
+        <p>Bu gizlilik politikasındaki değişiklikler, yeni bir yürürlük tarihi ile bu sayfada yayınlanacaktır.</p>
+
+        <h3>9. İletişim</h3>
+        <p>İletişim: <a href="mailto:ihsandincer3561@gmail.com">ihsandincer3561@gmail.com</a></p>
+
+        <div class="back-top"><a href="#top">Yukarı dön ↑</a></div>
+      </section>
+
+      <section id="en" class="policy" lang="en">
+        <h2>Privacy Policy</h2>
+        <div class="meta">
+          <span><strong>Developer:</strong> Namaz Takip</span>
+          <span><strong>Effective Date:</strong> November 20, 2026</span>
+        </div>
+        <p class="intro">This privacy policy explains how the Namaz Takip iOS app, published on the App Store as "Prayer Tracker: Salah Times", handles data.</p>
+
+        <h3>1. Account and Analytics</h3>
+        <p>Namaz Takip requires no account, no sign-up, and uses no analytics SDK.</p>
+
+        <h3>2. Location Data</h3>
+        <ul>
+          <li>Location (when-in-use permission) is used to calculate prayer times and the Qibla direction.</li>
+          <li>For prayer times, the coordinates (rounded to 4 decimal places) are sent over HTTPS to the third-party AlAdhan API (api.aladhan.com).</li>
+          <li>The place name is resolved via Apple's geocoding service.</li>
+          <li>Users who prefer not to grant location access can choose a city manually. City search uses Apple Maps (MapKit); the chosen city's name and coordinates are stored only on the device.</li>
+          <li>The last known coordinates are stored on the device to refresh notifications in the background.</li>
+          <li>The app does not use location for advertising.</li>
+        </ul>
+
+        <h3>3. On-Device Data Storage</h3>
+        <p>Prayer history, missed-prayer (kaza) records, the kaza plan, streaks, and settings are stored on the device (and in the user's own device backups). If iCloud is enabled on the device, this data is also backed up to the user's own iCloud account (Apple iCloud key-value storage); the backup is accessible only with the user's Apple ID, and it is restored only with the user's confirmation. The Home Screen and Lock Screen widgets read a summary of today's prayer times and statuses from a storage area shared on the device. The developer (Namaz Takip) has no server and cannot access this data. Deleting the app deletes the data on the device; the iCloud backup can be managed in iOS Settings &gt; Apple Account &gt; iCloud.</p>
+
+        <h3>4. Local Notifications</h3>
+        <p>Local notifications remind the user 15 minutes before prayers. They are scheduled on the device and may be refreshed in the background.</p>
+
+        <h3>5. Advertising</h3>
+        <p>The app shows banner ads via Google AdMob. In the EEA, UK, and Switzerland, consent is collected with Google's User Messaging Platform; ads are only requested when consent allows it (non-personalized ads may still be shown). The App Tracking Transparency prompt asks permission to use the advertising identifier (IDFA); declining does not affect app features. Google may process device identifiers, IP address, and ad interaction data under its own policies: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></p>
+
+        <h3>6. Children's Privacy</h3>
+        <p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+
+        <h3>7. Managing Permissions</h3>
+        <p>Location, notification, and tracking permissions can be changed in iOS Settings.</p>
+
+        <h3>8. Changes to This Policy</h3>
+        <p>Changes will be posted on this page with a new effective date.</p>
+
+        <h3>9. Contact</h3>
+        <p>Contact: <a href="mailto:ihsandincer3561@gmail.com">ihsandincer3561@gmail.com</a></p>
+
+        <div class="back-top"><a href="#top">Back to top ↑</a></div>
+      </section>
+
+      <section id="ar" class="policy" lang="ar" dir="rtl">
+        <h2>سياسة الخصوصية</h2>
+        <div class="meta">
+          <span><strong>المطوّر:</strong> <bdi>Namaz Takip</bdi></span>
+          <span><strong>تاريخ السريان:</strong> <bdi>20 نوفمبر 2026</bdi></span>
+        </div>
+        <p class="intro">توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <bdi>Namaz Takip</bdi> لنظام <bdi>iOS</bdi>، المنشور في App Store باسم <bdi>Prayer Tracker: Salah Times</bdi>، مع البيانات.</p>
+
+        <h3>1. الحساب والتحليلات</h3>
+        <p>لا يتطلب تطبيق <bdi>Namaz Takip</bdi> إنشاء حساب أو تسجيل دخول، ولا يستخدم أي حزمة برمجية للتحليلات (<bdi>analytics SDK</bdi>).</p>
+
+        <h3>2. بيانات الموقع</h3>
+        <ul>
+          <li>يُستخدم الموقع الجغرافي (بإذن الاستخدام أثناء تشغيل التطبيق) لحساب مواقيت الصلاة واتجاه القبلة.</li>
+          <li>لحساب مواقيت الصلاة، تُرسل الإحداثيات (مقرّبة إلى 4 منازل عشرية) عبر بروتوكول <bdi>HTTPS</bdi> إلى واجهة برمجة التطبيقات الخارجية <bdi>AlAdhan API</bdi> (<bdi>api.aladhan.com</bdi>).</li>
+          <li>يُحدَّد اسم المكان عبر خدمة الترميز الجغرافي من <bdi>Apple</bdi>.</li>
+          <li>يمكن للمستخدمين الذين لا يرغبون في منح إذن الموقع اختيار المدينة يدويًا. يتم البحث عن المدينة عبر خدمة خرائط <bdi>Apple</bdi> (<bdi>MapKit</bdi>)، ويُخزَّن اسم المدينة المختارة وإحداثياتها على الجهاز فقط.</li>
+          <li>تُخزَّن آخر إحداثيات معروفة على الجهاز لتحديث الإشعارات في الخلفية.</li>
+          <li>لا يستخدم التطبيق الموقع الجغرافي لأغراض الإعلان.</li>
+        </ul>
+
+        <h3>3. تخزين البيانات على الجهاز</h3>
+        <p>تُخزَّن سجلات الصلاة، وسجلات صلوات القضاء، وخطة القضاء، وسلاسل الانتظام، والإعدادات على الجهاز (وفي النسخ الاحتياطية الخاصة بجهاز المستخدم). إذا كانت خدمة <bdi>iCloud</bdi> مفعّلة على الجهاز، تُنسخ هذه البيانات احتياطيًا أيضًا إلى حساب <bdi>iCloud</bdi> الخاص بالمستخدم؛ ولا يمكن الوصول إلى النسخة الاحتياطية إلا بمعرّف <bdi>Apple</bdi> الخاص بالمستخدم، ولا تتم الاستعادة إلا بموافقته. تقرأ أدوات الشاشة الرئيسية وشاشة القفل ملخصًا لمواقيت صلاة اليوم وحالاتها من مساحة تخزين مشتركة على الجهاز. لا يملك المطوّر (<bdi>Namaz Takip</bdi>) أي خادم ولا يمكنه الوصول إلى هذه البيانات. يؤدي حذف التطبيق إلى حذف البيانات الموجودة على الجهاز؛ ويمكن إدارة نسخة <bdi>iCloud</bdi> الاحتياطية من إعدادات <bdi>iOS</bdi>.</p>
+
+        <h3>4. الإشعارات المحلية</h3>
+        <p>تذكّر الإشعارات المحلية المستخدم قبل مواقيت الصلاة بـ 15 دقيقة. وتُجدوَل هذه الإشعارات على الجهاز وقد يتم تحديثها في الخلفية.</p>
+
+        <h3>5. الإعلانات</h3>
+        <p>يعرض التطبيق إعلانات بانر عبر <bdi>Google AdMob</bdi>. في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، يتم جمع الموافقة باستخدام <bdi>Google User Messaging Platform</bdi>؛ ولا تُطلب الإعلانات إلا عندما تسمح الموافقة بذلك (وقد يستمر عرض إعلانات غير مخصصة). يطلب إشعار <bdi>App Tracking Transparency</bdi> الإذن لاستخدام معرّف الإعلانات (<bdi>IDFA</bdi>)؛ ولا يؤثر رفض هذا الإذن على ميزات التطبيق. قد تعالج <bdi>Google</bdi> معرّفات الأجهزة وعنوان <bdi>IP</bdi> وبيانات التفاعل مع الإعلانات وفقًا لسياساتها الخاصة: <bdi><a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></bdi></p>
+
+        <h3>6. خصوصية الأطفال</h3>
+        <p>التطبيق غير موجّه للأطفال دون سن 13 عامًا ولا يجمع بياناتهم عن علم.</p>
+
+        <h3>7. إدارة الأذونات</h3>
+        <p>يمكن تغيير أذونات الموقع والإشعارات والتتبّع في إعدادات <bdi>iOS</bdi>.</p>
+
+        <h3>8. التغييرات على هذه السياسة</h3>
+        <p>سيتم نشر أي تغييرات على هذه الصفحة مع تاريخ سريان جديد.</p>
+
+        <h3>9. التواصل</h3>
+        <p>للتواصل: <bdi><a href="mailto:ihsandincer3561@gmail.com">ihsandincer3561@gmail.com</a></bdi></p>
+
+        <div class="back-top"><a href="#top">العودة إلى الأعلى ↑</a></div>
+      </section>
+
+      <section id="de" class="policy" lang="de">
+        <h2>Datenschutzerklärung</h2>
+        <div class="meta">
+          <span><strong>Entwickler:</strong> Namaz Takip</span>
+          <span><strong>Gültig ab:</strong> 20. November 2026</span>
+        </div>
+        <p class="intro">Diese Datenschutzerklärung erläutert, wie die iOS-App Namaz Takip, im App Store als „Prayer Tracker: Salah Times“ veröffentlicht, Daten verarbeitet.</p>
+
+        <h3>1. Konto und Analyse</h3>
+        <p>Namaz Takip erfordert kein Konto und keine Registrierung und verwendet kein Analyse-SDK.</p>
+
+        <h3>2. Standortdaten</h3>
+        <ul>
+          <li>Der Standort (mit der Berechtigung „Beim Verwenden der App“) wird verwendet, um Gebetszeiten und die Qibla-Richtung zu berechnen.</li>
+          <li>Für die Gebetszeiten werden die Koordinaten (auf 4 Dezimalstellen gerundet) per HTTPS an die Drittanbieter-API AlAdhan (api.aladhan.com) gesendet.</li>
+          <li>Der Ortsname wird über den Geokodierungsdienst von Apple ermittelt.</li>
+          <li>Nutzer, die keinen Standortzugriff erlauben möchten, können eine Stadt manuell auswählen. Die Stadtsuche erfolgt über Apple Karten (MapKit); Name und Koordinaten der gewählten Stadt werden nur auf dem Gerät gespeichert.</li>
+          <li>Die zuletzt bekannten Koordinaten werden auf dem Gerät gespeichert, um Benachrichtigungen im Hintergrund zu aktualisieren.</li>
+          <li>Die App verwendet den Standort nicht für Werbung.</li>
+        </ul>
+
+        <h3>3. Datenspeicherung auf dem Gerät</h3>
+        <p>Gebetsverlauf, Aufzeichnungen über versäumte Gebete (Kaza), der Kaza-Plan, Serien (Streaks) und Einstellungen werden auf dem Gerät (und in den eigenen Geräte-Backups des Nutzers) gespeichert. Ist iCloud auf dem Gerät aktiviert, werden diese Daten zusätzlich im eigenen iCloud-Konto des Nutzers gesichert (Apple iCloud Key-Value-Speicher); die Sicherung ist nur mit der Apple-ID des Nutzers zugänglich und wird nur nach Bestätigung durch den Nutzer wiederhergestellt. Die Widgets für Home- und Sperrbildschirm lesen eine Zusammenfassung der heutigen Gebetszeiten und -status aus einem auf dem Gerät gemeinsam genutzten Speicherbereich. Der Entwickler (Namaz Takip) betreibt keinen Server und kann nicht auf diese Daten zugreifen. Das Löschen der App löscht die Daten auf dem Gerät; die iCloud-Sicherung kann in den iOS-Einstellungen unter Apple Account &gt; iCloud verwaltet werden.</p>
+
+        <h3>4. Lokale Benachrichtigungen</h3>
+        <p>Lokale Benachrichtigungen erinnern den Nutzer 15 Minuten vor den Gebeten. Sie werden auf dem Gerät geplant und können im Hintergrund aktualisiert werden.</p>
+
+        <h3>5. Werbung</h3>
+        <p>Die App zeigt Bannerwerbung über Google AdMob an. Im EWR, im Vereinigten Königreich und in der Schweiz wird die Einwilligung über Googles User Messaging Platform eingeholt; Werbung wird nur angefordert, wenn die Einwilligung dies zulässt (nicht personalisierte Werbung kann weiterhin angezeigt werden). Die Abfrage „App Tracking Transparency“ bittet um Erlaubnis zur Verwendung der Werbekennung (IDFA); eine Ablehnung beeinträchtigt keine Funktionen der App. Google kann Gerätekennungen, IP-Adressen und Daten zur Werbeinteraktion gemäß seinen eigenen Richtlinien verarbeiten: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></p>
+
+        <h3>6. Datenschutz für Kinder</h3>
+        <p>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen.</p>
+
+        <h3>7. Berechtigungen verwalten</h3>
+        <p>Standort-, Benachrichtigungs- und Tracking-Berechtigungen können in den iOS-Einstellungen geändert werden.</p>
+
+        <h3>8. Änderungen dieser Datenschutzerklärung</h3>
+        <p>Änderungen werden auf dieser Seite mit einem neuen Gültigkeitsdatum veröffentlicht.</p>
+
+        <h3>9. Kontakt</h3>
+        <p>Kontakt: <a href="mailto:ihsandincer3561@gmail.com">ihsandincer3561@gmail.com</a></p>
+
+        <div class="back-top"><a href="#top">Nach oben ↑</a></div>
+      </section>
+
+      <section id="ru" class="policy" lang="ru">
+        <h2>Политика конфиденциальности</h2>
+        <div class="meta">
+          <span><strong>Разработчик:</strong> Namaz Takip</span>
+          <span><strong>Дата вступления в силу:</strong> 20 ноября 2026 г.</span>
+        </div>
+        <p class="intro">Настоящая политика конфиденциальности объясняет, как iOS-приложение Namaz Takip, опубликованное в App Store под названием «Prayer Tracker: Salah Times», обрабатывает данные.</p>
+
+        <h3>1. Учётная запись и аналитика</h3>
+        <p>Namaz Takip не требует создания учётной записи или регистрации и не использует аналитические SDK.</p>
+
+        <h3>2. Данные о местоположении</h3>
+        <ul>
+          <li>Местоположение (с разрешением «При использовании») используется для расчёта времени молитв и направления киблы.</li>
+          <li>Для получения времени молитв координаты (округлённые до 4 знаков после запятой) отправляются по HTTPS в сторонний сервис AlAdhan API (api.aladhan.com).</li>
+          <li>Название места определяется через службу геокодирования Apple.</li>
+          <li>Пользователи, которые не хотят предоставлять доступ к местоположению, могут выбрать город вручную. Поиск города выполняется через Apple Карты (MapKit); название и координаты выбранного города хранятся только на устройстве.</li>
+          <li>Последние известные координаты сохраняются на устройстве для обновления уведомлений в фоновом режиме.</li>
+          <li>Приложение не использует местоположение для рекламы.</li>
+        </ul>
+
+        <h3>3. Хранение данных на устройстве</h3>
+        <p>История молитв, записи о пропущенных молитвах (каза), план восполнения каза, серии (streaks) и настройки хранятся на устройстве (и в собственных резервных копиях устройства пользователя). Если на устройстве включён iCloud, эти данные также сохраняются в собственной учётной записи iCloud пользователя (хранилище «ключ-значение» Apple iCloud); резервная копия доступна только с Apple ID пользователя и восстанавливается только с его подтверждения. Виджеты на экране «Домой» и экране блокировки считывают сводку сегодняшнего времени молитв и их статусов из общей области хранения на устройстве. У разработчика (Namaz Takip) нет сервера, и он не имеет доступа к этим данным. Удаление приложения удаляет данные на устройстве; резервной копией iCloud можно управлять в настройках iOS: Apple Account &gt; iCloud.</p>
+
+        <h3>4. Локальные уведомления</h3>
+        <p>Локальные уведомления напоминают пользователю за 15 минут до молитв. Они планируются на устройстве и могут обновляться в фоновом режиме.</p>
+
+        <h3>5. Реклама</h3>
+        <p>Приложение показывает баннерную рекламу через Google AdMob. В ЕЭЗ, Великобритании и Швейцарии согласие собирается с помощью Google User Messaging Platform; реклама запрашивается только тогда, когда это позволяет согласие (неперсонализированная реклама всё равно может показываться). Запрос App Tracking Transparency запрашивает разрешение на использование рекламного идентификатора (IDFA); отказ не влияет на функции приложения. Google может обрабатывать идентификаторы устройств, IP-адрес и данные о взаимодействии с рекламой в соответствии со своими политиками: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a></p>
+
+        <h3>6. Конфиденциальность детей</h3>
+        <p>Приложение не предназначено для детей младше 13 лет и сознательно не собирает их данные.</p>
+
+        <h3>7. Управление разрешениями</h3>
+        <p>Разрешения на доступ к местоположению, уведомлениям и отслеживанию можно изменить в настройках iOS.</p>
+
+        <h3>8. Изменения в этой политике</h3>
+        <p>Изменения будут публиковаться на этой странице с новой датой вступления в силу.</p>
+
+        <h3>9. Контакты</h3>
+        <p>Контакт: <a href="mailto:ihsandincer3561@gmail.com">ihsandincer3561@gmail.com</a></p>
+
+        <div class="back-top"><a href="#top">Наверх ↑</a></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
